@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+body {
+    background-color: rgb(244, 250, 189);
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+p, h1, h3, {
+    text-align: center;
+    color: #333;
+}
+
+nav {
+    background-color: yellow;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: darkred;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: red; 
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    align-items: center;
+    background: rgb(244, 235, 235);
+
+}
+
+.Tentang-saya {
+    background: rgb(45, 11, 21);
+    padding: 200]px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.poto {
+    display: block;
+    margin: 0 auto;
+    width: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.Tentang-saya h3 {
+    font-size: 24px;
+    color: darkred; /* diperbaiki */
+}
+
+.Tentang-saya p {
+    font-size: 14px;
+    color: #555;
+    margin: 3px 0;
+}
+
+.container h3 {
+    font-size: 20px;
+    color: darkred;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: pink;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+thead {
+    background-color: yellow;
+    color: darkred;
+}
+
+th, td {
+    padding: 12px;
+    border: 2px solid yellow; 
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background-color: pink;
+}
+
+.Pengalaman {
+    text-align: center;
+    list-style:none;
+    padding: 0;
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    min-height: 200px;
+
+}
+
+#Kontak i {
+    color: darkred;
+    margin-right: 8px;
+}
+
+#Kontak a {
+    color: #333;
+    text-decoration: none;
+    margin-right: 20px;
+}
+#Kontak a:hover {
+    color: darkred;
+    text-decoration: underline;
+}
